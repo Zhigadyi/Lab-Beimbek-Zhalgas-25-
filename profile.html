@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Профиль — Полка</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="ticket">
+    <a href="index.html" class="logo">Полка<span>.</span></a>
+    <nav class="site-nav">
+      <a href="index.html">Главная</a>
+      <a href="books.html">Каталог</a>
+      <a href="profile.html" class="active">Профиль</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="profile-hero">
+    <div class="reader-card">
+      <div class="reader-card-top">
+        <div class="avatar">ЕК</div>
+        <div>
+          <h2>Беймбек Жалгас</h2>
+          <p class="reader-email">wsdfva@mail.ru</p>
+        </div>
+      </div>
+
+      <div class="reader-meta">
+        <div><span>Читательский билет</span><strong>№ 20841</strong></div>
+        <div><span>С библиотекой с</span><strong>март 2022</strong></div>
+        <div><span>Тариф</span><strong>Безлимит</strong></div>
+        <div><span>Статус</span><strong>Активен</strong></div>
+      </div>
+
+      <a href="#" class="btn btn--brass">Редактировать профиль</a>
+    </div>
+
+    <div>
+      <h1 style="font-size:1.9rem;">Мой профиль</h1>
+      <p>Ваша статистика чтения и книги, к которым вы возвращаетесь.</p>
+
+      <div class="stat-row">
+        <div class="stat-box"><strong>128</strong><span>книг прочитано</span></div>
+        <div class="stat-box"><strong>3</strong><span>сейчас читает</span></div>
+        <div class="stat-box"><strong>42</strong><span>в избранном</span></div>
+        <div class="stat-box"><strong>214 ч</strong><span>времени за чтением</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Сейчас читаю</h2>
+        <p>Книги, на которых вы остановились</p>
+      </div>
+    </div>
+
+    <div class="progress-list">
+      <div class="progress-item">
+        <div class="mini-cover cover--forest">М</div>
+        <div>
+          <h4>Мастер и Маргарита — Михаил Булгаков</h4>
+          <p>Глава 14 из 32</p>
+          <div class="bar"><span style="width:44%"></span></div>
+        </div>
+        <span class="progress-pct">44%</span>
+      </div>
+
+      <div class="progress-item">
+        <div class="mini-cover cover--navy">1</div>
+        <div>
+          <h4>1984 — Джордж Оруэлл</h4>
+          <p>Глава 6 из 24</p>
+          <div class="bar"><span style="width:21%"></span></div>
+        </div>
+        <span class="progress-pct">21%</span>
+      </div>
+
+      <div class="progress-item">
+        <div class="mini-cover cover--brass">К</div>
+        <div>
+          <h4>Краткая история времени — Стивен Хокинг</h4>
+          <p>Глава 9 из 11</p>
+          <div class="bar"><span style="width:82%"></span></div>
+        </div>
+        <span class="progress-pct">82%</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Любимые жанры</h2>
+        <p>По количеству прочитанных книг</p>
+      </div>
+    </div>
+    <div class="chip-row">
+      <a class="chip" href="books.html"><i style="background:var(--forest)"></i>Классика · 51 книга</a>
+      <a class="chip" href="books.html"><i style="background:var(--navy)"></i>Фантастика · 34 книги</a>
+      <a class="chip" href="books.html"><i style="background:var(--stamp)"></i>Поэзия · 22 книги</a>
+      <a class="chip" href="books.html"><i style="background:var(--brass)"></i>Научпоп · 21 книга</a>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:80px;">
+    <div class="section-head">
+      <div>
+        <h2>История чтения</h2>
+        <p>Последние книги в вашем билете</p>
+      </div>
+    </div>
+
+    <table class="history-table">
+      <thead>
+        <tr>
+          <th>Книга</th>
+          <th>Автор</th>
+          <th>Дата завершения</th>
+          <th>Статус</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Сто лет одиночества</td>
+          <td>Габриэль Гарсиа Маркес</td>
+          <td>28 августа 2026</td>
+          <td><span class="status-pill status-pill--done">Прочитано</span></td>
+        </tr>
+        <tr>
+          <td>Война и мир, том 1</td>
+          <td>Лев Толстой</td>
+          <td>2 июля 2026</td>
+          <td><span class="status-pill status-pill--done">Прочитано</span></td>
+        </tr>
+        <tr>
+          <td>Эпоха империй</td>
+          <td>Эрик Хобсбаум</td>
+          <td>—</td>
+          <td><span class="status-pill status-pill--progress">В процессе</span></td>
+        </tr>
+        <tr>
+          <td>Тайна перевала</td>
+          <td>Игорь Раев</td>
+          <td>14 мая 2026</td>
+          <td><span class="status-pill status-pill--done">Прочитано</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>© 2026 Полка. Электронная библиотека.</p>
+    <div class="footer-links">
+      <a href="#">Правила пользования</a>
+      <a href="#">Поддержка</a>
+      <a href="#">Для авторов</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

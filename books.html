@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог — Полка</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="ticket">
+    <a href="index.html" class="logo">Полка<span>.</span></a>
+    <nav class="site-nav">
+      <a href="index.html">Главная</a>
+      <a href="books.html" class="active">Каталог</a>
+      <a href="profile.html">Профиль</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <div style="padding-top:40px;">
+    <h1 style="font-size:2.1rem;">Каталог книг</h1>
+    <p>12 480 изданий. Используйте фильтры слева, чтобы найти книгу по жанру, языку или году.</p>
+    <form class="catalog-search" action="books.html" method="get">
+      <input type="text" name="q" placeholder="Автор, название или жанр…">
+      <button type="submit" class="btn btn--primary">Найти</button>
+    </form>
+  </div>
+
+  <div class="catalog-layout">
+
+    <aside class="filters">
+      <div class="filter-group">
+        <h4>Жанр</h4>
+        <label class="filter-option"><input type="checkbox" checked> Классика</label>
+        <label class="filter-option"><input type="checkbox"> Фантастика</label>
+        <label class="filter-option"><input type="checkbox"> Детектив</label>
+        <label class="filter-option"><input type="checkbox"> Поэзия</label>
+        <label class="filter-option"><input type="checkbox"> Научпоп</label>
+        <label class="filter-option"><input type="checkbox"> История</label>
+      </div>
+
+      <div class="filter-group">
+        <h4>Язык</h4>
+        <label class="filter-option"><input type="checkbox" checked> Русский</label>
+        <label class="filter-option"><input type="checkbox"> Английский</label>
+        <label class="filter-option"><input type="checkbox"> Французский</label>
+      </div>
+
+      <div class="filter-group">
+        <h4>Доступность</h4>
+        <label class="filter-option"><input type="checkbox"> Есть аудиоверсия</label>
+        <label class="filter-option"><input type="checkbox"> Можно скачать</label>
+      </div>
+
+      <button class="btn btn--outline btn--small" style="width:100%; justify-content:center;">Сбросить фильтры</button>
+    </aside>
+
+    <div>
+      <div class="catalog-toolbar">
+        <p style="margin:0;">Найдено <strong>248</strong> книг</p>
+        <select aria-label="Сортировка">
+          <option>По популярности</option>
+          <option>По году издания</option>
+          <option>По алфавиту</option>
+          <option>Сначала новые</option>
+        </select>
+      </div>
+
+      <div class="book-grid">
+        <a class="book-card" href="book.html">
+          <div class="cover cover--forest"><span class="cover-letter">М</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--forest">Роман</span>
+            <h3>Мастер и Маргарита</h3>
+            <p class="book-card__author">Михаил Булгаков</p>
+            <p class="book-card__meta">1967 · 480 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--navy"><span class="cover-letter">1</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--navy">Антиутопия</span>
+            <h3>1984</h3>
+            <p class="book-card__author">Джордж Оруэлл</p>
+            <p class="book-card__meta">1949 · 328 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--stamp"><span class="cover-letter">П</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--stamp">Поэзия</span>
+            <h3>Пепел и звёзды</h3>
+            <p class="book-card__author">Анна Летова</p>
+            <p class="book-card__meta">2023 · 142 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--brass"><span class="cover-letter">К</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--brass">Научпоп</span>
+            <h3>Краткая история времени</h3>
+            <p class="book-card__author">Стивен Хокинг</p>
+            <p class="book-card__meta">1988 · 256 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--forest"><span class="cover-letter">С</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--forest">Роман</span>
+            <h3>Сто лет одиночества</h3>
+            <p class="book-card__author">Габриэль Гарсиа Маркес</p>
+            <p class="book-card__meta">1967 · 432 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--navy"><span class="cover-letter">Т</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--navy">Детектив</span>
+            <h3>Тайна перевала</h3>
+            <p class="book-card__author">Игорь Раев</p>
+            <p class="book-card__meta">2019 · 312 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--forest"><span class="cover-letter">В</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--forest">Классика</span>
+            <h3>Война и мир</h3>
+            <p class="book-card__author">Лев Толстой</p>
+            <p class="book-card__meta">1869 · 1 274 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--brass"><span class="cover-letter">Э</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--brass">История</span>
+            <h3>Эпоха империй</h3>
+            <p class="book-card__author">Эрик Хобсбаум</p>
+            <p class="book-card__meta">1987 · 398 стр.</p>
+          </div>
+        </a>
+
+        <a class="book-card" href="book.html">
+          <div class="cover cover--stamp"><span class="cover-letter">Л</span></div>
+          <div class="book-card__body">
+            <span class="tag tag--stamp">Поэзия</span>
+            <h3>Лирика ночи</h3>
+            <p class="book-card__author">Марина Соколова</p>
+            <p class="book-card__meta">2021 · 96 стр.</p>
+          </div>
+        </a>
+      </div>
+
+      <nav class="pagination" aria-label="Пагинация">
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">…</a>
+        <a href="#">28</a>
+      </nav>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>© 2026 Полка. Электронная библиотека.</p>
+    <div class="footer-links">
+      <a href="#">Правила пользования</a>
+      <a href="#">Поддержка</a>
+      <a href="#">Для авторов</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

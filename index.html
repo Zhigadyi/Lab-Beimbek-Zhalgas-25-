@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Полка — электронная библиотека</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="ticket">
+    <a href="index.html" class="logo">Полка<span>.</span></a>
+    <nav class="site-nav">
+      <a href="index.html" class="active">Главная</a>
+      <a href="books.html">Каталог</a>
+      <a href="profile.html">Профиль</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="container hero">
+    <div>
+      <h1>Открой книгу —<br>открой мир</h1>
+      <p class="lead">Более 12 000 книг в одном месте: классика, современная проза, наука и поэзия. Читайте с любого устройства и возвращайтесь туда, где остановились.</p>
+
+      <form class="catalog-search" action="books.html" method="get">
+        <input type="text" name="q" placeholder="Автор, название или жанр…">
+        <button type="submit" class="btn btn--primary">Найти</button>
+      </form>
+
+      <div class="hero-actions">
+        <a href="books.html" class="btn btn--outline">Смотреть каталог</a>
+        <a href="profile.html" class="btn btn--ghost">Мой читательский билет</a>
+      </div>
+
+      <div class="hero-stat-line">
+        <div><strong>12 480</strong><span>книг в фонде</span></div>
+        <div><strong>340</strong><span>новых поступлений в месяц</span></div>
+        <div><strong>24 / 7</strong><span>доступ без ограничений</span></div>
+      </div>
+    </div>
+
+    <div class="spine-stack" aria-hidden="true">
+      <div class="spine spine--1"><span>Толстой</span></div>
+      <div class="spine spine--2"><span>Достоевский</span></div>
+      <div class="spine spine--3"><span>Оруэлл</span></div>
+      <div class="spine spine--4"><span>Кинг</span></div>
+      <div class="spine spine--5"><span>Чехов</span></div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-head">
+      <div>
+        <h2>Новые поступления</h2>
+        <p>То, что добавили в библиотеку на этой неделе</p>
+      </div>
+      <a href="books.html">Весь каталог →</a>
+    </div>
+
+    <div class="book-grid">
+      <a class="book-card" href="book.html">
+        <div class="cover cover--forest"><span class="cover-letter">М</span></div>
+        <div class="book-card__body">
+          <span class="tag tag--forest">Роман</span>
+          <h3>Мастер и Маргарита</h3>
+          <p class="book-card__author">Михаил Булгаков</p>
+          <p class="book-card__meta">1967 · 480 стр.</p>
+        </div>
+      </a>
+
+      <a class="book-card" href="book.html">
+        <div class="cover cover--navy"><span class="cover-letter">1</span></div>
+        <div class="book-card__body">
+          <span class="tag tag--navy">Антиутопия</span>
+          <h3>1984</h3>
+          <p class="book-card__author">Джордж Оруэлл</p>
+          <p class="book-card__meta">1949 · 328 стр.</p>
+        </div>
+      </a>
+
+      <a class="book-card" href="book.html">
+        <div class="cover cover--stamp"><span class="cover-letter">П</span></div>
+        <div class="book-card__body">
+          <span class="tag tag--stamp">Поэзия</span>
+          <h3>Пепел и звёзды</h3>
+          <p class="book-card__author">Анна Летова</p>
+          <p class="book-card__meta">2023 · 142 стр.</p>
+        </div>
+      </a>
+
+      <a class="book-card" href="book.html">
+        <div class="cover cover--brass"><span class="cover-letter">К</span></div>
+        <div class="book-card__body">
+          <span class="tag tag--brass">Научпоп</span>
+          <h3>Краткая история времени</h3>
+          <p class="book-card__author">Стивен Хокинг</p>
+          <p class="book-card__meta">1988 · 256 стр.</p>
+        </div>
+      </a>
+
+      <a class="book-card" href="book.html">
+        <div class="cover cover--forest"><span class="cover-letter">С</span></div>
+        <div class="book-card__body">
+          <span class="tag tag--forest">Роман</span>
+          <h3>Сто лет одиночества</h3>
+          <p class="book-card__author">Габриэль Гарсиа Маркес</p>
+          <p class="book-card__meta">1967 · 432 стр.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-head">
+      <div>
+        <h2>Категории</h2>
+        <p>Выберите полку по настроению</p>
+      </div>
+    </div>
+    <div class="chip-row">
+      <a class="chip" href="books.html"><i style="background:var(--forest)"></i>Классика</a>
+      <a class="chip" href="books.html"><i style="background:var(--navy)"></i>Фантастика</a>
+      <a class="chip" href="books.html"><i style="background:var(--stamp)"></i>Поэзия</a>
+      <a class="chip" href="books.html"><i style="background:var(--brass)"></i>Научпоп</a>
+      <a class="chip" href="books.html"><i style="background:var(--forest-dark)"></i>Детектив</a>
+      <a class="chip" href="books.html"><i style="background:#7A4A2B"></i>История</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>© 2026 Полка. Электронная библиотека.</p>
+    <div class="footer-links">
+      <a href="#">Правила пользования</a>
+      <a href="#">Поддержка</a>
+      <a href="#">Для авторов</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
